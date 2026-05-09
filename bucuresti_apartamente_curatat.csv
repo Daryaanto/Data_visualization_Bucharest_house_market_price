@@ -1,0 +1,111 @@
+﻿sector,zone,property_type,rooms,surface_mp,floor,construction_status,price_eur,plus_tva,price_per_m2_eur
+Sector 1,Pipera,apartament,2,45.44,Parter / 11,În construcție,127000,True,2794.89
+Sector 1,Pipera,apartament,2,44.7,Etaj 4 / 5,În construcție,96900,True,2167.79
+Sector 1,Pipera,apartament,2,56.2,Etaj 4 / 4,Finalizată,83000,True,1476.87
+Sector 1,Pipera,apartament,2,58.0,Etaj 3 / 5,Finalizată,125900,True,2170.69
+Sector 1,Pipera,apartament,3,91.0,Etaj 3 / 4,Finalizată,127000,True,1395.6
+Sector 1,Pipera,apartament,2,68.5,Etaj 2 / 4,Finalizată,101000,True,1474.45
+Sector 1,Pipera,apartament,2,43.57,Etaj 2 / 11,În construcție,112000,True,2570.58
+Sector 1,Pipera,apartament,3,88.0,Etaj 5 / 5,Finalizată,189000,True,2147.73
+Sector 1,Pipera,apartament,2,53.59,Etaj 4 / 11,În construcție,134000,True,2500.47
+Sector 1,Pipera,apartament,3,114.5,Etaj 5 / 8,Finalizată,179900,True,1571.18
+Sector 1,Floreasca,apartament,2,101.0,Ultimele 2 etaje / 11,Finalizată,226000,True,2237.62
+Sector 1,Floreasca,apartament,2,74.0,Etaj 6 / 9,Finalizată,255000,True,3445.95
+Sector 1,Floreasca,apartament,4,162.0,Etaj 5 / 8,În construcție,495000,True,3055.56
+Sector 1,Floreasca,apartament,3,85.0,Etaj 4 / 8,În construcție,280000,True,3294.12
+Sector 1,Domenii,apartament,2,48.0,Mansardă / 5,Finalizată,158000,False,3291.67
+Sector 1,Domenii,apartament,2,60.0,Parter / 3,Finalizată,129500,False,2158.33
+Sector 1,Domenii,apartament,2,44.0,Etaj 7 / 7,,89000,False,2022.73
+Sector 1,Domenii,apartament,2,52.0,Etaj 5 / 10,Finalizată,224999,False,4326.9
+Sector 1,Domenii,apartament,4,184.0,Etaj 1 / 6,Finalizată,520000,False,2826.09
+Sector 1,Domenii,apartament,3,64.25,Parter / 13,Finalizată,299000,False,4653.7
+Sector 1,Domenii,apartament,3,75.0,Parter / 2,Finalizată,331122,True,4414.96
+Sector 1,Domenii,apartament,3,77.0,Parter / 2,Finalizată,187500,False,2435.06
+Sector 2,P-ța Muncii,apartament,2,54.5,Etaj 1 / 4,Finalizată,194300,True,3565.14
+Sector 2,Tei,apartament,2,65.39,Etaj 5 / 12,În construcție,182900,True,2797.06
+Sector 2,Tei,apartament,3,65.0,Etaj 10 / 10,,105000,False,1615.38
+Sector 3,Theodor Pallady,apartament,2,47.8,Etaj 6 / 11,Finalizată,95000,True,1987.45
+Sector 3,Unirii,apartament,2,58.0,Etaj 2 / 3,Finalizată,199000,True,3431.03
+Sector 3,Titan,apartament,2,50.0,Parter / 11,,102990,False,2059.8
+Sector 3,Titan,apartament,3,65.0,Etaj 4,,96990,False,1492.15
+Sector 3,Titan,apartament,2,39.95,Etaj 4 / 4,Finalizată,77000,True,1927.41
+Sector 3,Titan,apartament,2,61.0,Etaj 1 / 7,Finalizată,154500,False,2532.79
+Sector 4,Berceni,apartament,2,54.17,Etaj 4 / 5,Finalizată,108000,False,1993.72
+Sector 4,Berceni,apartament,2,57.0,Etaj 2 / 10,Finalizată,107000,False,1877.19
+Sector 4,Berceni,apartament,2,65.0,Etaj 4 / 6,Finalizată,138500,False,2130.77
+Sector 4,Berceni,apartament,3,59.0,Parter / 6,Finalizată,115000,False,1949.15
+Sector 4,Berceni,apartament,3,62.03,Etaj 1,,228000,False,3675.64
+Sector 4,Alexandru Obregia,apartament,3,58.0,Etaj 3 / 8,,120000,False,2068.97
+Sector 4,Berceni,apartament,4,143.0,Etaj 4,,190000,True,1328.67
+Sector 4,Berceni,apartament,3,65.0,Etaj 1,Finalizată,109900,False,1690.77
+Sector 5,13 Septembrie,apartament,2,52.0,Etaj 7 / 11,Finalizată,175000,False,3365.38
+Sector 5,13 Septembrie,apartament,2,68.0,Etaj 7 / 10,,175000,False,2573.53
+Sector 5,Cotroceni,apartament,2,53.0,Etaj 2,,165000,False,3113.21
+Sector 6,Militari,apartament,2,54.0,Etaj 2 / 10,,97900,False,1812.96
+Sector 6,Militari,apartament,2,54.0,Etaj 5 / 10,Finalizată,134800,False,2496.3
+Sector 6,Lujerului,apartament,2,47.0,Etaj 6 / 9,,104998,False,2234.0
+Sector 3,Theodor Pallady,apartament,3,74.26,Etaj 1 / 10,În construcție,149000,True,2006.46
+Sector 6,Militari,apartament,1,30.0,Etaj 3 / 6,În construcție,41200,False,1373.33
+Sector 1,Pipera,apartament,3,109.4,Etaj 4 / 8,,209900,True,1918.65
+Sector 1,Pipera,apartament,3,66.6,Parter / 4,Finalizată,161000,False,2417.42
+Sector 3,Theodor Pallady,apartament,2,47.8,Etaj 6 / 11,Finalizată,94500,True,1976.99
+Sector 1,Nord,apartament,1,42.0,Etaj 6 / 10,Finalizată,96000,True,2285.71
+Sector 6,Militari,apartament,2,42.0,Etaj 2 / 10,,63000,False,1500.0
+Sector 1,Pipera,apartament,2,52.7,Etaj 1 / 4,În construcție,116500,True,2210.63
+Sector 3,Theodor Pallady,apartament,2,63.9,Etaj 1 / 4,La roșu,105500,True,1651.02
+Sector 1,Pipera,apartament,4,123.0,Etaj 1 / 3,În construcție,319000,True,2593.5
+Sector 1,Pipera,apartament,3,75.0,Etaj 3 / 8,Finalizată,190000,True,2533.33
+Sector 1,Nord,apartament,1,42.0,Etaj 4 / 10,Finalizată,96000,True,2285.71
+Sector 6,Militari,apartament,2,50.0,Etaj 1 / 5,Finalizată,75000,False,1500.0
+Sector 6,Uverturii,apartament,2,54.0,Etaj 2 / 10,,81000,True,1500.0
+Sector 6,Militari,apartament,1,29.0,Etaj 7 / 7,În construcție,41100,False,1417.24
+Sector 6,Militari,apartament,2,51.0,Etaj 5 / 7,În construcție,67400,False,1321.57
+Sector 1,Băneasa / Henri Coandă,apartament,2,64.7,Etaj 1 / 2,,159900,True,2471.41
+Sector 4,Metalurgiei,apartament,2,58.5,Etaj 10 / 11,Finalizată,165000,False,2820.51
+Sector 3,Theodor Pallady,apartament,3,76.3,Etaj 1 / 3,În construcție,114500,True,1500.66
+Sector 3,Theodor Pallady,apartament,3,90.1,Etaj 1 / 3,În construcție,148700,True,1650.39
+Sector 6,Drumul Taberei,apartament,2,53.0,Etaj 2 / 11,În construcție,112000,True,2113.21
+Sector 1,Floreasca,apartament,4,164.0,Etaj 1 / 14,Finalizată,513000,True,3128.05
+Sector 1,Floreasca,apartament,2,64.0,Etaj 5 / 11,Finalizată,210000,False,3281.25
+Sector 2,Barbu Văcărescu,apartament,3,79.0,Etaj 5 / 11,Finalizată,295000,False,3734.18
+Sector 3,Theodor Pallady,apartament,2,47.0,Etaj 1,,76264,True,1622.64
+Sector 4,Giurgiului,apartament,3,68.0,Etaj 1,,125000,False,1838.24
+Sector 6,Drumul Taberei,apartament,2,40.3,Etaj 4 / 11,În construcție,116600,True,2893.3
+Sector 3,Theodor Pallady,apartament,1,34.6,Etaj 1,,57960,True,1675.14
+Sector 1,Pipera,apartament,4,147.0,Etaj 1,,499000,True,3394.56
+Sector 4,Apărătorii Patriei,apartament,2,54.0,Parter / 3,Finalizată,103600,False,1918.52
+Sector 1,Floreasca,apartament,3,79.0,Etaj 2 / 20,Finalizată,450000,True,5696.2
+Sector 1,Sisești,apartament,3,66.0,Etaj 1 / 10,În construcție,191876,True,2907.21
+Sector 2,Moșilor,apartament,1,40.67,Etaj 3 / 4,În construcție,150318,True,3696.04
+Sector 2,Moșilor,apartament,1,26.48,Parter / 4,În construcție,122031,True,4608.42
+Sector 5,Rahova,apartament,2,46.39,Etaj 8 / 10,În construcție,77400,True,1668.46
+Sector 6,Drumul Taberei,apartament,1,31.0,Etaj 4 / 10,,69500,False,2241.94
+Sector 2,Iancului,apartament,3,74.1,Parter / 11,În construcție,186500,True,2516.87
+Sector 2,Doamna Ghica,apartament,4,89.0,Etaj 5 / 12,În construcție,298000,True,3348.31
+Sector 6,Drumul Taberei,apartament,2,59.3,Etaj 11 / 11,În construcție,117000,True,1973.02
+Sector 1,Floreasca,apartament,2,81.0,Etaj 1,,400000,True,4938.27
+Sector 1,Floreasca,apartament,3,135.0,Etaj 2,,600000,True,4444.44
+Sector 1,Floreasca,apartament,3,117.0,Etaj 1 / 7,În construcție,530000,True,4529.91
+Sector 1,Floreasca,apartament,3,100.0,Etaj 4,,520000,True,5200.0
+Sector 1,Sisești,apartament,2,53.0,Etaj 3 / 5,Proiect,117559,True,2218.09
+Sector 1,Floreasca,apartament,4,143.0,Etaj 10,,1320000,True,9230.77
+Sector 1,Herăstrău,apartament,2,59.0,Etaj 2 / 5,Finalizată,281000,True,4762.71
+Sector 1,Floreasca,apartament,4,106.0,Etaj 2 / 7,Finalizată,395000,False,3726.42
+Sector 6,Drumul Taberei,apartament,1,48.0,Etaj 8 / 11,,118000,False,2458.33
+Sector 3,Decebal,apartament,3,78.0,Etaj 8 / 9,Finalizată,225000,False,2884.62
+Ultracentral,Victoriei,apartament,2,41.0,Etaj 1 / 10,Finalizată,139000,False,3390.24
+Sector 1,Floreasca,apartament,3,95.57,Etaj 4 / 15,Finalizată,295000,False,3086.74
+Sector 3,Titan,apartament,3,70.0,Etaj 1 / 10,Finalizată,145000,False,2071.43
+Sector 3,Theodor Pallady,apartament,1,45.0,Etaj 1 / 3,În construcție,69564,True,1545.87
+Ultracentral,Universitate,apartament,4,76.99,Etaj 7 / 8,Finalizată,248000,False,3221.2
+Sector 3,Calea Călărașilor,apartament,3,70.0,Parter / 3,Finalizată,194000,False,2771.43
+Ultracentral,Universitate,apartament,2,43.0,Etaj 8 / 9,,141990,False,3302.09
+Sector 1,Floreasca,apartament,3,61.78,Etaj 11 / 12,Finalizată,177000,False,2865.0
+Sector 1,Herăstrău,apartament,3,102.0,Parter / 5,Finalizată,620000,False,6078.43
+Sector 1,Herăstrău,apartament,4,165.0,Etaj 1 / 4,Finalizată,690000,False,4181.82
+Sector 6,Drumul Taberei,apartament,2,42.16,Etaj 4 / 4,Finalizată,94499,False,2241.44
+Sector 6,Lujerului,apartament,2,60.3,Etaj 1 / 3,În construcție,120600,True,2000.0
+Sector 3,Titan,apartament,2,49.0,Parter / 4,Finalizată,89900,False,1834.69
+Sector 3,Titan,apartament,3,65.0,Etaj 4 / 4,Finalizată,115000,False,1769.23
+Sector 3,Titan,apartament,1,41.7,Etaj 3 / 11,În construcție,70200,True,1683.45
+Sector 3,Titan,apartament,2,49.0,Parter / 4,Finalizată,89000,False,1816.33
